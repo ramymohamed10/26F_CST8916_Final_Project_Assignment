@@ -3,7 +3,7 @@
 ## Real-time Monitoring System for Rideau Canal Skateway
 
 **Course:** CST8916 - Remote Data and Real-time Applications  
-**Weight:** 30% of final grade  
+**Weight:** 25% of final grade  
 
 ---
 
